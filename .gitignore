@@ -1,0 +1,16 @@
+# Файлы зависимостей CocoaPods
+Pods/
+
+# Временные файлы сборки Xcode
+DerivedData/
+build/
+
+# Пользовательские настройки Xcode
+*.xcuserstate
+*.xcworkspace/xcuserdata/
+
+# Системные файлы macOS
+.DS_Store
+
+# Логи
+*.log
